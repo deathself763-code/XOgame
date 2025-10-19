@@ -1,0 +1,14 @@
+C:\Users\iTech\OneDrive\Documents\colleg-pdfs\backend course\c#\projects\XOgame\XOgame\bin\Debug\net8.0\XOgame.exe
+C:\Users\iTech\OneDrive\Documents\colleg-pdfs\backend course\c#\projects\XOgame\XOgame\bin\Debug\net8.0\XOgame.deps.json
+C:\Users\iTech\OneDrive\Documents\colleg-pdfs\backend course\c#\projects\XOgame\XOgame\bin\Debug\net8.0\XOgame.runtimeconfig.json
+C:\Users\iTech\OneDrive\Documents\colleg-pdfs\backend course\c#\projects\XOgame\XOgame\bin\Debug\net8.0\XOgame.dll
+C:\Users\iTech\OneDrive\Documents\colleg-pdfs\backend course\c#\projects\XOgame\XOgame\bin\Debug\net8.0\XOgame.pdb
+C:\Users\iTech\OneDrive\Documents\colleg-pdfs\backend course\c#\projects\XOgame\XOgame\obj\Debug\net8.0\XOgame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iTech\OneDrive\Documents\colleg-pdfs\backend course\c#\projects\XOgame\XOgame\obj\Debug\net8.0\XOgame.AssemblyInfoInputs.cache
+C:\Users\iTech\OneDrive\Documents\colleg-pdfs\backend course\c#\projects\XOgame\XOgame\obj\Debug\net8.0\XOgame.AssemblyInfo.cs
+C:\Users\iTech\OneDrive\Documents\colleg-pdfs\backend course\c#\projects\XOgame\XOgame\obj\Debug\net8.0\XOgame.csproj.CoreCompileInputs.cache
+C:\Users\iTech\OneDrive\Documents\colleg-pdfs\backend course\c#\projects\XOgame\XOgame\obj\Debug\net8.0\XOgame.dll
+C:\Users\iTech\OneDrive\Documents\colleg-pdfs\backend course\c#\projects\XOgame\XOgame\obj\Debug\net8.0\refint\XOgame.dll
+C:\Users\iTech\OneDrive\Documents\colleg-pdfs\backend course\c#\projects\XOgame\XOgame\obj\Debug\net8.0\XOgame.pdb
+C:\Users\iTech\OneDrive\Documents\colleg-pdfs\backend course\c#\projects\XOgame\XOgame\obj\Debug\net8.0\XOgame.genruntimeconfig.cache
+C:\Users\iTech\OneDrive\Documents\colleg-pdfs\backend course\c#\projects\XOgame\XOgame\obj\Debug\net8.0\ref\XOgame.dll
